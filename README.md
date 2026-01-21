@@ -1,6 +1,6 @@
 #  Java DSA Complete Cheat Sheet
 ![Java](https://img.shields.io/badge/Java-DSA-orange)
-![GitHub stars](https://img.shields.io/github/stars/Rarebuffalo/java-dsa-cheatsheet)
+![GitHub stars](https://img.shields.io/github/stars/Rarebuffalo/Java-for-DSA)
 A comprehensive, beginner-friendly guide to Data Structures and Algorithms in Java.
 
 ##  Features
